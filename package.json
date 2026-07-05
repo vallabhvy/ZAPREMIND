@@ -1,0 +1,16 @@
+{
+  "name": "zapremind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZapRemind - Location-aware smart shopping reminders",
+  "scripts": {
+    "dev:api": "pnpm --filter api dev",
+    "dev:mobile": "pnpm --filter zapremind-mobile start",
+    "build:api": "pnpm --filter api build",
+    "lint": "pnpm --filter api lint && pnpm --filter zapremind-mobile lint",
+    "typecheck": "pnpm --filter api typecheck && pnpm --filter zapremind-mobile typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
